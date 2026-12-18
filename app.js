@@ -163,11 +163,11 @@
     if (person === "olenka") {
       return `<div class="scene barbie-scene"><span class="lips" style="top:18px;left:22px">💖</span>
         <span class="lips" style="bottom:50px;left:30px">👑</span><span class="lips" style="bottom:60px;right:30px">💎</span>
-        <div class="frame"><img src="img/barbie-face.jpg" alt="Olenka's Barbie avatar"></div><div class="label">Olenka</div><img class="sticker sticker-barbie" src="img/sticker-barbie.webp" alt=""></div>`;
+        <div class="frame"><img src="img/barbie-face.jpg" alt="Olenka's Barbie avatar"></div><div class="label">Olenka</div></div>`;
     }
     return `<div class="scene jade-scene"><span class="lips" style="top:18px;left:22px">💋</span>
       <span class="lips" style="bottom:50px;left:30px">💎</span><span class="lips" style="bottom:60px;right:30px">💅</span>
-      <div class="frame"><img src="img/jade-face.jpg" alt="Jade avatar"></div><div class="label">KATO AS JADE</div><img class="sticker sticker-bratz" src="img/logo-bratz.jpg" alt=""></div>`;
+      <div class="frame"><img src="img/jade-face.jpg" alt="Jade avatar"></div><div class="label">KATO AS JADE</div></div>`;
   }
 
   function topbar() {
