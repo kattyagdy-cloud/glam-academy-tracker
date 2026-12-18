@@ -181,7 +181,7 @@
       <div class="who"><img src="${PEOPLE[me].face}" alt="">${esc(PEOPLE[me].name)}
         ${S.store.demo ? `<button class="linkbtn" data-act="switch-demo">switch person</button>` : `<button class="linkbtn" data-act="signout">sign out</button>`}</div>
     </div>
-    ${S.store.demo ? `<div class="banner">Demo mode. Progress is saved in this browser only. Add your Supabase details to config.js to share progress between you.</div>` : ""}`;
+    ${S.store.demo ? `<div class="banner">Live demo with sample progress. Use “Peek at” to see the other partner's plan or “switch person” to study as her. Changes stay in your browser only.</div>` : ""}`;
   }
 
   function heroHTML(person) {

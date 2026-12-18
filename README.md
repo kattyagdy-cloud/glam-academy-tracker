@@ -2,7 +2,9 @@
 
 A shared learning tracker I designed and shipped for my AI consultancy start-up. Two partners at different starting levels each follow a personalised AI fluency plan, record progress and hours, add their own items and chat in a small built-in messenger.
 
-Live site. https://rococo-cobbler-ba966f.netlify.app (sign-in is limited to the two partners, so visitors see the sign-in page)
+Live demo with sample data. https://kattyagdy-cloud.github.io/glam-academy-tracker/
+
+The real tracker runs at https://rococo-cobbler-ba966f.netlify.app, where sign-in is limited to the two partners.
 
 ## What it does
 
@@ -24,6 +26,7 @@ Live site. https://rococo-cobbler-ba966f.netlify.app (sign-in is limited to the 
 - `index.html`, `app.js`, `styles.css`. The front end
 - `data/plan-data.json`. The learning plan
 - `config.js`. Supabase settings. Empty in this copy, which runs the tracker in demo mode with progress saved in the browser
+- `demo.js`. Sample progress, hours and chat messages for the public demo. Add `?reset=1` to the demo address to start again
 - `setup.sql`, `grants.sql`, `chat.sql`. Database tables, access rules and the chat table
 - `set-password.sql`. Sets a sign-in password for an existing user
 - `materials/video-notes.md`. Research notes behind the plan structure
@@ -34,4 +37,4 @@ Open `index.html` through any static web server, for example `npx serve .`. With
 
 ## Notes on this public copy
 
-The Supabase project address and key, real email addresses and the theme images were removed. Progress and chat messages live in the database and were never part of the code.
+The Supabase project address and key, real email addresses and the original theme images were removed. The pictures in `img/` are simple stand-ins drawn for this copy, and the Russian settings guide in Olenka's plan is not included. Progress and chat messages live in the database and were never part of the code.
