@@ -37,4 +37,4 @@ Open `index.html` through any static web server, for example `npx serve .`. With
 
 ## Notes on this public copy
 
-The Supabase project address and key, real email addresses and the original theme images were removed. The pictures in `img/` are simple stand-ins drawn for this copy, and the Russian settings guide in Olenka's plan is not included. Progress and chat messages live in the database and were never part of the code.
+The Supabase project address and key, real email addresses and the original theme images were removed. Pictures showing branded characters or logos were replaced with original sketches and stand-ins, and the Russian settings guide in Olenka's plan is not included. Progress and chat messages live in the database and were never part of the code.
